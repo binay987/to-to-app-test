@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "email": "admin@admin.com",
+    "password": "Admin@123"
+  },
+  "invalidUser": {
+    "email": "bin@email.com",
+    "password": "bas123"
+  }
+}

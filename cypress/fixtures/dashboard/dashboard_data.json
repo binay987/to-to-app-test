@@ -1,0 +1,17 @@
+{
+  "login": {
+    "username": "admin@admin.com",
+    "password": "Admin@123"
+  },
+  "task": {
+    "title": "Test Automation Task",
+    "list": "Test1",
+    "priority": "High",
+    "date": "2025-08-18T10:30"
+  },
+  "list": [
+    {"name": "Binaya"},
+    {"name": "Automation List 2"}
+
+]
+}

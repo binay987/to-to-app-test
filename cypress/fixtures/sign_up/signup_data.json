@@ -1,0 +1,38 @@
+{
+  "invalidUsers": [
+    {
+      "name": "Test User 1",
+      "dob": "2030-05-12",
+      "countryCode": "+977",
+      "phone": "12345",
+      "email": "invalidEmail",
+      "gender": "male"
+    },
+    {
+      "name": "Test User 2",
+      "dob": "1999-10-10",
+      "countryCode": "+977",
+      "phone": "98abcd1234",
+      "email": "user2@wrong",
+      "gender": "female"
+    }
+  ],
+  "validUsers": [
+    {
+      "name": "Valid User 1",
+      "dob": "1998-04-15",
+      "countryCode": "+977",
+      "phone": "9812345678",
+      "email": "valid1@example.com",
+      "gender": "male"
+    },
+    {
+      "name": "Valid User 2",
+      "dob": "2000-09-25",
+      "countryCode": "+977",
+      "phone": "9801234567",
+      "email": "valid2@example.com",
+      "gender": "female"
+    }
+  ]
+}
